@@ -32,8 +32,8 @@ const FAQS = [
 
 const CustomMetalFabricationBangalore = () => {
   const pageUrl = "/custom-metal-fabrication-bangalore";
-  const pageTitle = "Custom Metal Fabrication Bangalore | Metal Fabrication Works Karnataka & India | MAM Industries";
-  const pageDesc = "End-to-end custom metal fabrication in Bangalore: CNC laser cutting, CNC bending, welding, laser marking & powder coating for prototypes and OEM production across Karnataka & India.";
+  const pageTitle = "Custom Metal Fabrication Bangalore | MAM Industries";
+  const pageDesc = "End-to-end metal fabrication in Yelachenahalli, Bengaluru for MS, SS, GI & Al. Prototypes & bulk B2B runs with laser cutting, bending & same-day quotes.";
   const pageKeywords = "metal fabrication bangalore, custom metal fabrication karnataka, metal fabrication works india, custom sheet metal fabrication bengaluru, ms ss fabrication bangalore";
 
   const jsonLd = {

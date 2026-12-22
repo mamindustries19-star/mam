@@ -1,6 +1,6 @@
 import { useMemo } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, Phone, Star, ShieldCheck, Zap } from "lucide-react";
+import { ArrowRight, Phone, Star, ShieldCheck, Zap, MessageCircle } from "lucide-react";
 import { SITE } from "@/lib/site";
 import { useSiteConfig } from "@/lib/queries";
 import AnimatedCounter from "@/components/AnimatedCounter";
@@ -119,7 +119,7 @@ const Hero = () => {
             {heroSubtitle}
           </p>
           <p className="text-sm md:text-base text-metallic/90 max-w-2xl leading-relaxed mb-8">
-            We manufacture custom metal components, brackets, panels, trays, enclosures, machine parts and fabricated assemblies based on customer drawings, CAD files, dimensions and project requirements.
+            Located on Kanakapura Road in Yelachenahalli, Bangalore South, we serve OEMs, contractors, architects and factories across Bikasipura, JP Nagar, Banashankari, Electronic City, Bommasandra, Peenya, Jigani and wider Karnataka with drawing-to-part manufacturing.
           </p>
 
           <div className="flex flex-wrap gap-3">
@@ -127,7 +127,7 @@ const Hero = () => {
               to="/contact"
               className="group inline-flex items-center gap-2 bg-accent text-accent-foreground px-6 py-3.5 rounded-md font-semibold text-sm shadow-accentglow hover:bg-accent/90 transition-all"
             >
-              Request a Quote
+              Get a Quote
               <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
             </Link>
             <a
@@ -135,8 +135,23 @@ const Hero = () => {
               className="inline-flex items-center gap-2 bg-white/5 border border-white/15 backdrop-blur text-white px-6 py-3.5 rounded-md font-semibold text-sm hover:bg-white/10 transition-all"
             >
               <Phone size={16} className="text-accent" />
-              {SITE.phone}
+              Call Now
             </a>
+            <a
+              href={SITE.whatsapp}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 bg-highlight text-highlight-foreground px-6 py-3.5 rounded-md font-semibold text-sm hover:bg-highlight/90 transition-all"
+            >
+              <MessageCircle size={16} />
+              WhatsApp Us
+            </a>
+            <Link
+              to="/services"
+              className="inline-flex items-center gap-2 bg-white/5 border border-white/15 backdrop-blur text-white px-6 py-3.5 rounded-md font-semibold text-sm hover:bg-white/10 transition-all"
+            >
+              Explore Our Services
+            </Link>
           </div>
         </div>
 

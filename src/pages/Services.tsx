@@ -104,8 +104,8 @@ const Services = () => {
   return (
     <>
       <SEO
-        title="Metal Cutting, Laser Cutting, CNC Bending & Fabrication Services | Bangalore, Karnataka & India"
-        description="Complete metal fabrication services in Bengaluru for Karnataka and pan-India OEMs: 3kW CNC fiber laser metal cutting, 250T CNC metal bending, laser metal marking, TIG/MIG/laser welding, powder coating, shutters, gates & PEB sheds."
+        title="Metal Fabrication Services Bangalore | MAM Industries"
+        description="CNC laser cutting, laser marking, CNC bending, welding & powder coating in Yelachenahalli, Bengaluru. MS/SS/GI/Al, DXF/CAD & same-day WhatsApp quotes."
         keywords="metal cutting services bangalore, cnc laser cutting karnataka, metal bending bangalore, laser marking services india, sheet metal fabrication bangalore, custom metal fabrication karnataka, welding services bangalore, powder coating bangalore"
         path="/services"
         jsonLd={[
@@ -164,7 +164,7 @@ const Services = () => {
                   <div className="relative">
                     <div className="absolute -top-3 -left-3 w-20 h-20 stripe-accent opacity-70 -z-10" />
                     <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-elevate bg-secondary">
-                      <img src={s.image_url} alt={`${s.title} Services at MAM Industries Bangalore`} loading="lazy" className="w-full h-full object-cover" />
+                      <img src={s.image_url} alt={`${s.title} for MS, SS, GI and Aluminium at MAM Industries Bengaluru`} loading="lazy" className="w-full h-full object-cover" />
                     </div>
                     <div className="absolute -bottom-4 -right-4 bg-primary text-primary-foreground px-4 py-2 rounded-md font-sora font-bold text-lg shadow-elevate">
                       {String(i + 1).padStart(2, "0")}

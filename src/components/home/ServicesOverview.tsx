@@ -44,7 +44,17 @@ const ServicesOverview = () => {
                 <div className="aspect-[16/10] overflow-hidden bg-secondary shrink-0 relative">
                   <img
                     src={s.image_url}
-                    alt={`${s.title} in Bangalore — MAM Industries`}
+                    alt={
+                      s.slug === "laser-cutting"
+                        ? "CNC fiber laser cutting mild steel sheet at MAM Industries Bengaluru"
+                        : s.slug === "cnc-bending"
+                        ? "250T CNC press brake sheet metal bending at MAM Industries Bengaluru"
+                        : s.slug === "laser-marking"
+                        ? "Fiber laser marking and engraving stainless steel at MAM Industries Bengaluru"
+                        : s.slug === "powder-coating"
+                        ? "Industrial RAL powder coating metal parts at MAM Industries Bengaluru"
+                        : `${s.title} at MAM Industries Bengaluru`
+                    }
                     width={800}
                     height={500}
                     loading="lazy"

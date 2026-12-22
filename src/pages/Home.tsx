@@ -13,14 +13,15 @@ import ContactCTA from "@/components/home/ContactCTA";
 import {
   getFAQPageSchema,
   getHowToSchema,
+  getImageObjectSchema,
   getLocalBusinessSchema,
   getOrganizationSchema,
   getWebPageSchema,
   getWebSiteSchema,
 } from "@/lib/seo";
 
-const homeTitle = "MAM Industries | Metal Cutting, Laser Cutting, CNC Bending & Fabrication in Bangalore, Karnataka & India";
-const homeDescription = "MAM Industries is a 5.0-rated precision metal fabrication company in Bengaluru offering 3kW CNC fiber laser metal cutting, 250T CNC metal bending, fiber laser metal marking, MIG/TIG/laser welding & powder coating across Bangalore, Karnataka & pan-India.";
+const homeTitle = "Laser Cutting & Fabrication in Bengaluru | MAM Industries";
+const homeDescription = "Sheet metal laser cutting, CNC bending, laser marking & powder coating on Kanakapura Rd, Bengaluru. MS/SS/GI/Al, DXF quotes & same-day WhatsApp replies.";
 
 const homeJsonLd = {
   "@context": "https://schema.org",
@@ -29,6 +30,10 @@ const homeJsonLd = {
     getOrganizationSchema(),
     getWebSiteSchema(),
     getWebPageSchema(homeTitle, homeDescription, "/"),
+    getImageObjectSchema(
+      "/og-image.jpg",
+      "CNC fiber laser cutting and sheet metal fabrication at MAM Industries Bangalore"
+    ),
     getHowToSchema(),
     getFAQPageSchema(FAQS),
   ],
@@ -39,7 +44,7 @@ const Home = () => (
     <SEO
       title={homeTitle}
       description={homeDescription}
-      keywords="metal cutting bangalore, laser cutting bangalore, metal bending bangalore, cnc bending bangalore, metal marking bangalore, laser marking bangalore, metal fabrication bangalore, sheet metal fabrication karnataka, custom metal fabrication india, stainless steel fabrication bangalore, pan india metal fabrication supplier"
+      keywords="metal fabrication bangalore, laser cutting bangalore, powder coating bangalore, metal fabricators in kanakapura road, metal fabricators in bikasipura, sheet metal fabrication bangalore, cnc bending services, welding services in bangalore, manufacturing companies in bangalore, yelachenahalli industrial area companies"
       path="/"
       jsonLd={homeJsonLd}
     />

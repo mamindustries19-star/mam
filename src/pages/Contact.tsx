@@ -19,6 +19,7 @@ const schema = z.object({
   material: z.string().trim().optional(),
   thickness: z.string().trim().optional(),
   quantity: z.string().trim().optional(),
+  drawingUrl: z.string().trim().max(300).optional(),
   service: z.string().trim().min(1, "Select a service"),
   message: z.string().trim().min(5, "Please provide project details").max(1000),
 });
@@ -93,7 +94,7 @@ const Contact = () => {
           email: parsed.data.email,
           phone: parsed.data.phone,
           service: parsed.data.service,
-          message: `Company: ${parsed.data.company || "N/A"} | Material: ${parsed.data.material || "N/A"} | Thickness: ${parsed.data.thickness || "N/A"} | Quantity: ${parsed.data.quantity || "N/A"} \n\n${parsed.data.message}`,
+          message: `Company: ${parsed.data.company || "N/A"} | Material: ${parsed.data.material || "N/A"} | Thickness: ${parsed.data.thickness || "N/A"} | Quantity: ${parsed.data.quantity || "N/A"} | Drawing Link: ${parsed.data.drawingUrl || "N/A"} \n\n${parsed.data.message}`,
           status: 'New'
         }
       ]);
@@ -177,8 +178,8 @@ const Contact = () => {
   return (
     <>
       <SEO
-        title="Contact MAM Industries | Metal Cutting, Laser Cutting & Fabrication Quote Bangalore & India"
-        description="Request a 24-hour quote from MAM Industries in Bengaluru for CNC laser metal cutting, CNC bending, laser marking, welding & custom metal fabrication. Serving Bangalore, Karnataka & pan-India."
+        title="Get a Same-Day Quote in Bengaluru | MAM Industries"
+        description="Request same-day WhatsApp or email quotes for laser cutting, CNC bending, marking & powder coating on Kanakapura Rd, Yelachenahalli, Bengaluru."
         keywords="contact mam industries, metal cutting quote bangalore, laser cutting bangalore contact, cnc bending quotation karnataka, sheet metal fabrication quote india"
         path="/contact"
         jsonLd={[
@@ -363,6 +364,16 @@ const Contact = () => {
                   </div>
 
                   <div className="sm:col-span-2">
+                    <label htmlFor="drawingUrl" className="text-[10px] font-bold text-muted-foreground uppercase tracking-[0.2em]">CAD Drawing / File Link (Optional — Google Drive, Dropbox, OneDrive)</label>
+                    <input
+                      id="drawingUrl"
+                      name="drawingUrl" type="url" maxLength={300}
+                      placeholder="https://drive.google.com/... (DXF, DWG, STEP, PDF)"
+                      className="mt-1.5 w-full bg-background border border-border rounded-md px-4 py-3 text-base focus:outline-none focus:border-accent transition-all placeholder:text-muted-foreground/50 font-medium md:text-sm"
+                    />
+                  </div>
+
+                  <div className="sm:col-span-2">
                     <label htmlFor="message" className="text-[10px] font-bold text-muted-foreground uppercase tracking-[0.2em]">Drawing / File Upload Details & Message *</label>
                     <textarea
                       id="message"
@@ -414,8 +425,8 @@ const Contact = () => {
                     ) : (
                       <>
                         MAM Industries<br />
-                        7th Mile, 113, Kanakapura Main Road,<br />
-                        Yelachenahalli, Naidu Layout,<br />
+                        No.113, Kanakapura Road, Yelachenahalli,<br />
+                        Uttarahalli, Bangalore South,<br />
                         Bengaluru, Karnataka 560062, India
                       </>
                     )}
@@ -456,6 +467,13 @@ const Contact = () => {
                   <div className="text-sm font-medium text-muted-foreground">{contactHours}</div>
                 </div>
               </div>
+            </div>
+
+            <div className="bg-card border border-border rounded-lg p-5 shadow-sm">
+              <h3 className="font-sora font-semibold text-sm text-primary mb-2">Bangalore & Karnataka Service Areas</h3>
+              <p className="text-xs text-muted-foreground leading-relaxed">
+                From our manufacturing unit on Kanakapura Road in Yelachenahalli, we serve industrial buyers, OEMs, contractors and architects across Bikasipura, JP Nagar, Konanakunte, Kumaraswamy Layout, Uttarahalli, Banashankari, Jayanagar, Electronic City, Bommasandra, Peenya, Jigani, and wider Karnataka.
+              </p>
             </div>
 
             <div className="rounded-lg overflow-hidden border border-border h-72 shadow-sm">

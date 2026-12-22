@@ -4,40 +4,48 @@ import { HelpCircle } from "lucide-react";
 
 export const FAQS = [
   {
-    q: "What is the typical turnaround for a fabrication job?",
-    a: "Prototypes are usually delivered in 3–7 working days. Batch and production runs depend on volume and finishing requirements — most jobs ship within 2–3 weeks of drawing approval.",
+    q: "Where can I get metal laser cutting services in Bangalore?",
+    a: "MAM Industries, located on Kanakapura Road, Yelachenahalli (Bangalore South), offers professional CNC fiber laser cutting services for MS, SS, aluminium and GI sheets. We serve clients across Bengaluru including JP Nagar, Banashankari, Electronic City, Mysuru Road, Tumkur Road and all of Karnataka.",
   },
   {
-    q: "Do you handle small batch and prototype work?",
-    a: "Yes. We routinely run prototypes, single-off pieces and short batches alongside high-volume production. Our nesting software keeps small jobs cost-efficient.",
+    q: "Does MAM Industries provide CNC fiber laser cutting?",
+    a: "Yes. We operate 3 kW CNC fiber laser cutting machines with a 2 m \u00d7 4 m cutting bed \u2014 one of the larger capacities available from a job-work shop in Bangalore. Our fiber laser delivers clean, burr-free cuts with \u00b10.1 mm precision on MS up to 16 mm, SS up to 8 mm, aluminium up to 5 mm and GI up to 4 mm.",
   },
   {
-    q: "Which materials and thicknesses can you cut?",
-    a: "Mild steel (0.8–16 mm), stainless steel (0.8–8 mm), aluminium (0.1–5 mm), and galvanised iron (0.8–4 mm) on our 3kW fibre laser cells with a 2m x 4m bed.",
+    q: "Can I share DXF or CAD drawings for quotation?",
+    a: "Absolutely. We accept .DXF, .DWG, .STEP, .STP, .IGS and dimensional PDF blueprints. Simply share your files via WhatsApp, email (mamindustries19@gmail.com) or our online contact form. Our team reviews feasibility, optimises nesting and returns a quote with material and lead-time breakdowns \u2014 usually within 24 hours.",
   },
   {
-    q: "Can you deliver across Karnataka and India?",
-    a: "Yes. We deliver across Bengaluru and Karnataka by road, and ship pan-India via trusted logistics partners. Site delivery and installation can be arranged.",
+    q: "Which sheet metal materials and thicknesses can you process?",
+    a: "We cut and bend: Mild Steel (MS) 0.8\u201316 mm, Stainless Steel (SS) 0.8\u20138 mm, Aluminium 0.1\u20135 mm, and Galvanised Iron (GI) 0.8\u20134 mm. Our 250 T CNC press brake handles flanges up to 3 m length with \u00b10.05\u00b0 angular tolerance.",
   },
   {
-    q: "Do you provide design and DFM support?",
-    a: "Absolutely. Send your sketches, samples or CAD files — our team reviews feasibility, optimises for nesting and forming, and returns DFM feedback before quoting.",
+    q: "Do you accept custom laser cutting job work in Bangalore?",
+    a: "Yes \u2014 we actively take custom laser cutting job work, single-piece prototypes, short batches and high-volume production runs. Our nesting software keeps unit costs low even on small orders, making us a popular choice for startups, R&D teams and small fabricators across Karnataka.",
   },
   {
-    q: "Is finishing (powder coating, plating) included?",
-    a: "Yes, through trusted finishing partners we manage end-to-end. You get a single point of contact and one consolidated invoice for the full fabrication package.",
+    q: "Can I get laser cutting and CNC bending from one supplier?",
+    a: "Yes. MAM Industries is a one-stop metal fabrication partner. We handle the complete workflow: laser cutting \u2192 CNC press brake bending \u2192 TIG/MIG welding \u2192 laser marking \u2192 powder coating. You get one point of contact and a single consolidated invoice.",
   },
   {
-    q: "Which file formats do you accept for custom designs & CAD?",
-    a: "We accept .DXF, .DWG, .STEP, .STP, .IGS, and standard dimensional PDF blueprints. For laser cutting and nesting operations, vector formats (.DXF or .DWG) are highly preferred to expedite feasibility reviews and accurate quotation turnaround.",
+    q: "Where can I find sheet metal fabricators near me in Bangalore?",
+    a: "MAM Industries is based at No.113, Kanakapura Road, Yelachenahalli, Bangalore \u2014 easily accessible from JP Nagar, Banashankari, Girinagar, Bikasipura, Uttarahalli and Electronic City. We also serve clients in Mysuru, Tumakuru, Mangaluru and ship pan-India.",
+  },
+  {
+    q: "Do you provide powder coating for fabricated metal components?",
+    a: "Yes. We offer industrial powder coating and surface finishing for all fabricated components \u2014 including RAL colour matching, primer coats and protective finishes for outdoor structures. This covers MS, GI and aluminium parts of all sizes.",
+  },
+  {
+    q: "What is the turnaround time for custom metal fabrication?",
+    a: "Prototypes: 3\u20137 working days. Batch production: 2\u20133 weeks after drawing approval, depending on volume and finishing. We offer expedited delivery for urgent requirements \u2014 contact us with your timeline and we will plan accordingly.",
   },
   {
     q: "What are your standard dimensional and angle tolerances?",
-    a: "For our 3kW CNC fibre laser cutting operations, we maintain linear tolerances of ±0.1 mm. For 250-ton CNC press-brake bending, we achieve angular tolerances of ±0.05° and linear flange tolerances of ±0.2 mm, matching OEM automotive and industrial requirements.",
+    a: "CNC fiber laser cutting: \u00b10.1 mm linear. CNC press brake bending: \u00b10.05\u00b0 angular, \u00b10.2 mm flange length \u2014 meeting OEM automotive and industrial requirements.",
   },
   {
-    q: "Do you offer bulk contract volume discounts for long-term OEM supply?",
-    a: "Absolutely. We offer dedicated pricing contracts (BOM agreements) for recurring monthly or quarterly requirements. We also support scheduled JIT (Just-In-Time) dispatch options and buffer-stock warehousing for critical automotive, electronic and solar OEMs.",
+    q: "Do you offer bulk volume discounts for long-term OEM supply?",
+    a: "Yes. We offer BOM pricing contracts for monthly or quarterly recurring requirements, JIT scheduled dispatch and buffer-stock options for critical OEMs in automotive, electronics and solar sectors across Karnataka and India.",
   },
 ];
 
@@ -50,11 +58,11 @@ const FAQ = () => (
           Answers <span className="text-accent">before you ask.</span>
         </h2>
         <p className="text-muted-foreground mt-4">
-          Common questions from OEMs, architects and contractors evaluating MAM Industries as a fabrication partner.
+          Common questions from OEMs, architects and contractors evaluating MAM Industries as a metal fabrication partner in Bangalore and Karnataka.
         </p>
         <div className="mt-6 inline-flex items-center gap-2 text-sm text-muted-foreground">
           <HelpCircle size={16} className="text-accent" />
-          Don't see yours? Just call us.
+          Don&apos;t see yours? Just call us.
         </div>
       </div>
 

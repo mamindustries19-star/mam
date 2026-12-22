@@ -176,8 +176,8 @@ const Gallery = () => {
   return (
     <>
       <SEO
-        title="Metal Fabrication Projects Gallery | Laser Cutting & CNC Bending Samples | Bangalore & India"
-        description="Explore MAM Industries' metal fabrication portfolio in Bengaluru: precision laser-cut MS/SS/Al parts, CNC bent brackets, welded frames, laser-marked components, and powder-coated enclosures supplied across Karnataka & India."
+        title="Fabrication & Laser Cutting Gallery | MAM Industries"
+        description="See CNC laser-cut MS/SS/Al parts, bent brackets, laser-marked plates & powder-coated enclosures made in Bengaluru by MAM Industries. Get a fast quote."
         keywords="metal fabrication projects bangalore, laser cutting portfolio karnataka, cnc bending samples india, stainless steel fabrication gallery, custom metal parts bangalore"
         path="/gallery"
         jsonLd={[

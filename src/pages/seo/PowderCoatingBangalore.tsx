@@ -5,35 +5,36 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import ContactCTA from "@/components/home/ContactCTA";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { getBreadcrumbSchema, getServiceSchema, getFAQPageSchema, getWebPageSchema } from "@/lib/seo";
+import { SITE } from "@/lib/site";
 
 const FAQS = [
   {
-    q: "What metal finishing services does MAM Industries provide in Bangalore?",
-    a: "MAM Industries provides professional powder coating, surface cleaning, and protective finishing for custom fabricated mild steel, stainless steel, and aluminum components.",
+    q: "What powder coating finish and color options are available in Bengaluru?",
+    a: "We offer standard RAL shades in matte, gloss, semi-gloss, textured, and structure finishes with multi-stage surface pretreatment for durable corrosion and UV resistance.",
   },
   {
-    q: "Why choose powder coating for sheet metal components?",
-    a: "Powder coating provides a tough, durable, and uniform protective layer that resists corrosion, scratches, chipping, and UV exposure far better than traditional liquid paint.",
+    q: "Which metal materials do you powder coat?",
+    a: "We provide industrial powder coating for mild steel (MS), galvanised iron (GI), stainless steel (SS), and aluminium fabricated components, enclosures, brackets, and structural frames.",
   },
   {
-    q: "What colors and surface textures are available for powder coating?",
-    a: "We support standard RAL shades in glossy, semi-gloss, matt, texture, and structure finishes to meet exact customer aesthetic and functional requirements.",
+    q: "What CAD file formats do you accept for fabrication + powder coating quotes?",
+    a: "Send .DXF, .DWG, .STEP, or dimensional PDF drawings via WhatsApp or email along with your RAL color code and quantity for same-day quoting.",
   },
   {
-    q: "Can I combine fabrication, welding, and powder coating in one order?",
-    a: "Yes. MAM Industries coordinates the full manufacturing workflow from drawing to laser cutting, CNC bending, welding, and powder coating, delivering finished components ready for assembly.",
+    q: "Is there a minimum order quantity (MOQ) or do you accept prototypes?",
+    a: "We accept single-piece prototypes, small batch orders, and bulk B2B production runs — ideal for OEMs, panel builders, and contractors in Bengaluru.",
   },
   {
-    q: "Do you deliver powder-coated metal parts across Karnataka and India?",
-    a: "Yes. Finished, quality-checked parts are securely packaged and dispatched across Bengaluru, Karnataka, and pan-India.",
+    q: "What is your typical turnaround time and delivery across Bengaluru?",
+    a: "Powder coating turnaround is typically 2 to 5 working days depending on batch size and finish. We coordinate delivery across Bengaluru (Yelachenahalli, Kanakapura Road, Peenya, Bommasandra, Electronic City), Karnataka, and pan-India.",
   },
 ];
 
 const PowderCoatingBangalore = () => {
   const pageUrl = "/powder-coating-bangalore";
-  const pageTitle = "Powder Coating Bangalore | Industrial Metal Finishing Karnataka & India | MAM Industries";
-  const pageDesc = "Industrial powder coating and metal surface finishing services in Bangalore (RAL colour matching, salt-spray tested) combined with laser cutting, CNC bending & fabrication for Karnataka and pan-India OEMs.";
-  const pageKeywords = "powder coating bangalore, metal finishing services karnataka, industrial powder coating india, sheet metal coating bangalore, ral powder coating bengaluru";
+  const pageTitle = "Powder Coating in Bangalore | RAL Colors | MAM Industries";
+  const pageDesc = "Industrial powder coating in Yelachenahalli, Bengaluru. Matte, gloss & textured RAL finishes for MS, GI & Al parts. Bulk, prototype & WhatsApp quotes.";
+  const pageKeywords = "powder coating bangalore, powder coating in bengaluru, powder coating kanakapura road, industrial powder coating yelachenahalli, ral powder coating bangalore";
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -215,14 +216,14 @@ const PowderCoatingBangalore = () => {
             <div className="bg-card border border-border p-6 rounded-lg space-y-3">
               <h3 className="font-semibold text-primary text-base">Bangalore Unit Location</h3>
               <p className="text-xs text-muted-foreground leading-relaxed">
-                MAM Industries<br />
-                7th Mile, 113, Kanakapura Main Road,<br />
-                Yelachenahalli, Naidu Layout,<br />
-                Bengaluru, Karnataka 560062, India
+                {SITE.name}<br />
+                {SITE.address.line1},<br />
+                {SITE.address.line2},<br />
+                {SITE.address.city}, {SITE.address.state} {SITE.address.pincode}, India
               </p>
               <p className="text-xs text-muted-foreground pt-1">
-                Phone: +91 78923 03386 / +91 98450 63230<br />
-                Email: info@mamindustries.in
+                Phone / WhatsApp: {SITE.phone}<br />
+                Email: {SITE.email}
               </p>
             </div>
           </aside>

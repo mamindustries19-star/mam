@@ -5,35 +5,36 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import ContactCTA from "@/components/home/ContactCTA";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { getBreadcrumbSchema, getServiceSchema, getFAQPageSchema, getWebPageSchema } from "@/lib/seo";
+import { SITE } from "@/lib/site";
 
 const FAQS = [
   {
-    q: "What metal materials can be laser marked at MAM Industries in Bangalore?",
-    a: "We perform fiber laser marking on stainless steel, mild steel, aluminum, brass, copper, and coated sheet metal components.",
+    q: "What file formats do you accept for laser marking and engraving?",
+    a: "We accept .DXF, .DWG, .PDF, and vector artwork files for logos, serial numbers, QR codes, and compliance markings. Send them via WhatsApp or email for a quick quote.",
   },
   {
-    q: "Can you laser mark sequential serial numbers and barcodes?",
-    a: "Yes. Our CNC laser marking systems support dynamic batch serialization, sequential serial numbers, 2D Data Matrix codes, QR codes, and custom part numbers.",
+    q: "Which metal materials can be laser marked at MAM Industries in Bengaluru?",
+    a: "We perform permanent fiber laser marking on stainless steel (SS), mild steel (MS), galvanised iron (GI), aluminium, brass, copper, and coated sheet metal components.",
   },
   {
-    q: "Does laser marking wear off over time?",
-    a: "No. Fiber laser marking creates high-contrast permanent marks or deep etchings directly into the metal surface that resist wear, heat, chemical exposure, and handling.",
+    q: "Do you have a minimum order quantity (MOQ) or accept prototypes?",
+    a: "No strict MOQ — we mark single-piece prototypes, custom nameplates, and high-volume serialized production batches with sequential serial numbers and 2D Data Matrix/QR codes.",
   },
   {
-    q: "How can I request a quote for laser marking services?",
-    a: "Send your part drawings, vector graphics (DXF/AI/PDF), marking specifications, and batch quantities to MAM Industries via our quote form or WhatsApp.",
+    q: "What is your typical turnaround time and delivery across Bengaluru?",
+    a: "Small marking jobs and prototypes typically complete within 1 to 3 working days, and bulk serialized batches in 3 to 5 days from our Yelachenahalli, Kanakapura Road unit with delivery across Bengaluru and Karnataka.",
   },
   {
-    q: "Do you handle batch metal marking for clients outside Bangalore?",
-    a: "Yes. We provide laser metal marking, QR/barcode serialization, and deep engraving for OEMs across Bangalore, Karnataka, and pan-India with fast logistics turnaround.",
+    q: "Can laser marking be combined with laser cutting, CNC bending, and powder coating?",
+    a: "Yes. We provide complete drawing-to-part manufacturing in Bengaluru, including laser cutting, CNC bending, powder coating (matte, gloss & textured RAL shades), and permanent laser marking.",
   },
 ];
 
 const LaserMarkingBangalore = () => {
   const pageUrl = "/laser-marking-bangalore";
-  const pageTitle = "Laser Marking & Metal Marking Bangalore | Fiber Laser Engraving Karnataka & India | MAM Industries";
-  const pageDesc = "Permanent fiber laser metal marking and engraving services in Bangalore for serial numbers, QR codes, barcodes, logos & industrial traceability across Karnataka and India.";
-  const pageKeywords = "laser marking bangalore, metal marking bangalore, metal laser engraving karnataka, fiber laser marking india, part serialization bangalore, qr code metal marking";
+  const pageTitle = "Laser Marking & Engraving Bangalore | MAM Industries";
+  const pageDesc = "Permanent fiber laser marking & engraving in Bengaluru on SS, MS & Aluminium. Serial numbers, QR codes, logos, bulk batches & fast WhatsApp quotes.";
+  const pageKeywords = "laser marking bangalore, laser engraving bengaluru, metal marking kanakapura road, fiber laser marking yelachenahalli, part serialization bangalore, qr code metal marking";
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -191,14 +192,14 @@ const LaserMarkingBangalore = () => {
             <div className="bg-card border border-border p-6 rounded-lg space-y-3">
               <h3 className="font-semibold text-primary text-base">Bangalore Unit Location</h3>
               <p className="text-xs text-muted-foreground leading-relaxed">
-                MAM Industries<br />
-                7th Mile, 113, Kanakapura Main Road,<br />
-                Yelachenahalli, Naidu Layout,<br />
-                Bengaluru, Karnataka 560062, India
+                {SITE.name}<br />
+                {SITE.address.line1},<br />
+                {SITE.address.line2},<br />
+                {SITE.address.city}, {SITE.address.state} {SITE.address.pincode}, India
               </p>
               <p className="text-xs text-muted-foreground pt-1">
-                Phone: +91 78923 03386 / +91 98450 63230<br />
-                Email: info@mamindustries.in
+                Phone / WhatsApp: {SITE.phone}<br />
+                Email: {SITE.email}
               </p>
             </div>
           </aside>

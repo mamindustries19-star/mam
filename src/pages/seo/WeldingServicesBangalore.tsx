@@ -5,6 +5,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import ContactCTA from "@/components/home/ContactCTA";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { getBreadcrumbSchema, getServiceSchema, getFAQPageSchema, getWebPageSchema } from "@/lib/seo";
+import { SITE } from "@/lib/site";
 
 const FAQS = [
   {
@@ -31,8 +32,8 @@ const FAQS = [
 
 const WeldingServicesBangalore = () => {
   const pageUrl = "/welding-services-bangalore";
-  const pageTitle = "Welding Services Bangalore | MIG, TIG & Laser Welding Karnataka & India | MAM Industries";
-  const pageDesc = "Industrial MIG, CO2, TIG, spot & fiber laser welding services in Bangalore for mild steel, stainless steel & aluminium assemblies. Serving Bengaluru, Karnataka & pan-India.";
+  const pageTitle = "Welding Services in Bangalore (MIG/TIG) | MAM Industries";
+  const pageDesc = "MIG, TIG, spot & fiber laser welding in Kanakapura Rd, Bengaluru for MS, SS & Al assemblies. Custom frames, enclosures & fast WhatsApp quotes.";
   const pageKeywords = "welding services bangalore, mig welding bangalore, tig welding bangalore, laser welding bangalore, metal welding karnataka, structural fabrication india";
 
   const jsonLd = {
@@ -218,14 +219,14 @@ const WeldingServicesBangalore = () => {
             <div className="bg-card border border-border p-6 rounded-lg space-y-3">
               <h3 className="font-semibold text-primary text-base">Bangalore Facility Address</h3>
               <p className="text-xs text-muted-foreground leading-relaxed">
-                MAM Industries<br />
-                7th Mile, 113, Kanakapura Main Road,<br />
-                Yelachenahalli, Naidu Layout,<br />
-                Bengaluru, Karnataka 560062, India
+                {SITE.name}<br />
+                {SITE.address.line1},<br />
+                {SITE.address.line2},<br />
+                {SITE.address.city}, {SITE.address.state} {SITE.address.pincode}, India
               </p>
               <p className="text-xs text-muted-foreground pt-1">
-                Phone: +91 78923 03386 / +91 98450 63230<br />
-                Email: info@mamindustries.in
+                Phone / WhatsApp: {SITE.phone}<br />
+                Email: {SITE.email}
               </p>
             </div>
           </aside>

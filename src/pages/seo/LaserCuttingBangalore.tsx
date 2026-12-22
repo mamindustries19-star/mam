@@ -9,32 +9,32 @@ import { SITE } from "@/lib/site";
 
 const FAQS = [
   {
-    q: "What is your typical turnaround time for laser cutting services in Bangalore?",
-    a: "For prototyping and short runs, we generally deliver within 3 to 5 business days. For high-volume production, lead times range between 1 and 2 weeks depending on material availability and processing queue."
+    q: "What CAD file formats do you accept for laser cutting?",
+    a: "We accept .DXF, .DWG, .STEP, and dimensional PDF drawings. You can share files via WhatsApp or email for same-day feasibility review and fast quotation."
   },
   {
-    q: "What CAD formats do you accept for CNC laser cutting designs?",
-    a: "We accept vector formats such as .DXF, .DWG, and .STEP files. If you only have hand-drawn sketches or physical parts, our engineering team can review them to create production-ready files."
+    q: "Which sheet metal materials and thicknesses can you laser cut?",
+    a: "We cut mild steel (MS 0.8mm – 16mm), stainless steel (SS 0.8mm – 8mm), aluminium (0.1mm – 5mm), and galvanised iron (GI 0.8mm – 4mm) on our 3kW CNC fiber laser with a 2m x 4m bed and ±0.1mm tolerance."
   },
   {
-    q: "What materials can be laser cut at MAM Industries?",
-    a: "We cut mild steel (MS 0.8mm – 16mm), stainless steel (SS 0.8mm – 8mm), aluminium (0.1mm – 5mm), and galvanised iron (GI 0.8mm – 4mm) on bed sizes up to 2m x 4m."
+    q: "Is there a minimum order quantity (MOQ) or do you accept prototypes?",
+    a: "No strict MOQ — we handle single-piece prototypes, urgent small batches, and high-volume B2B production runs using dynamic nesting software to keep costs competitive."
   },
   {
-    q: "Can laser cutting and CNC bending be done together?",
-    a: "Yes. We offer complete drawing-to-part manufacturing, combining precision laser cutting with 250T CNC press brake bending and TIG/MIG welding under one roof."
+    q: "What is your typical turnaround time and delivery across Bengaluru?",
+    a: "Prototypes and short runs typically ship in 3 to 5 working days, while bulk runs take 1 to 2 weeks. From Kanakapura Main Road, Yelachenahalli, we deliver across Bengaluru (Peenya, Bommasandra, Jigani, Electronic City, JP Nagar, Banashankari), Karnataka, and pan-India."
   },
   {
-    q: "Do you supply laser-cut metal parts across Karnataka and pan-India?",
-    a: "Yes. From our Bengaluru plant on Kanakapura Main Road, we deliver laser-cut components across all Bangalore industrial zones (Peenya, Bommasandra, Jigani, Electronic City, Whitefield), throughout Karnataka (Mysuru, Tumakuru, Hubballi, Mangaluru), and ship pan-India for OEMs and contractors."
+    q: "Can I combine laser cutting with CNC bending, laser marking, and powder coating?",
+    a: "Yes. We provide complete drawing-to-part manufacturing — CNC fiber laser cutting, 250T CNC bending, TIG/MIG welding, laser marking, and RAL powder coating finishes under one roof."
   }
 ];
 
 const LaserCuttingBangalore = () => {
   const pageUrl = "/laser-cutting-bangalore";
-  const pageTitle = "Laser Cutting & Metal Cutting Bangalore | CNC Fiber Laser Cutting Karnataka & India | MAM Industries";
-  const pageDesc = "3kW CNC fiber laser metal cutting services in Bangalore for mild steel (up to 16mm), stainless steel (8mm), aluminium (5mm) & GI (±0.1mm). Serving Bengaluru, Karnataka & pan-India B2B OEMs.";
-  const pageKeywords = "laser cutting bangalore, metal cutting bangalore, cnc fiber laser cutting services bengaluru, sheet metal laser cutting karnataka, ms ss aluminium laser cutting india, laser cutting job work bangalore";
+  const pageTitle = "Metal Laser Cutting Bangalore (MS, SS) | MAM Industries";
+  const pageDesc = "3kW CNC fiber laser cutting in Yelachenahalli, Bengaluru for MS, SS, GI & Aluminium. DXF/CAD quotes, prototype to bulk runs & fast WhatsApp pricing.";
+  const pageKeywords = "sheet metal laser cutting bangalore, metal laser cutting bangalore, ms laser cutting near me, cnc fiber laser cutting bengaluru, laser cutting kanakapura road, ss gi aluminium laser cutting";
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -196,9 +196,17 @@ const LaserCuttingBangalore = () => {
               <p className="leading-relaxed text-muted-foreground">
                 Flat laser-cut blanks can be seamlessly routed directly to our 250-ton CNC press brake bending line. By combining laser cutting and CNC bending under one roof, we eliminate intermediate vendor handling and ensure that hole locations match bend lines accurately.
               </p>
-              <Link to="/cnc-bending-bangalore" className="inline-flex items-center gap-1 text-xs font-semibold text-accent uppercase tracking-wider hover:underline">
-                View CNC Bending Services in Bangalore <ArrowRight size={14} />
-              </Link>
+              <div className="flex flex-wrap gap-4 pt-1">
+                <Link to="/cnc-bending-bangalore" className="inline-flex items-center gap-1 text-xs font-semibold text-accent uppercase tracking-wider hover:underline">
+                  CNC Bending Services <ArrowRight size={14} />
+                </Link>
+                <Link to="/laser-marking-bangalore" className="inline-flex items-center gap-1 text-xs font-semibold text-accent uppercase tracking-wider hover:underline">
+                  Laser Marking &amp; Engraving <ArrowRight size={14} />
+                </Link>
+                <Link to="/powder-coating-bangalore" className="inline-flex items-center gap-1 text-xs font-semibold text-accent uppercase tracking-wider hover:underline">
+                  Powder Coating Services <ArrowRight size={14} />
+                </Link>
+              </div>
             </div>
 
             {/* H2: Laser Cutting Cost in Bangalore */}
@@ -280,6 +288,10 @@ const LaserCuttingBangalore = () => {
                 </Link>
                 <Link to="/powder-coating-bangalore" className="flex items-center justify-between text-sm text-muted-foreground hover:text-accent font-medium py-1 transition-colors">
                   <span>Powder Coating Bangalore</span>
+                  <ArrowRight size={14} />
+                </Link>
+                <Link to="/laser-marking-bangalore" className="flex items-center justify-between text-sm text-muted-foreground hover:text-accent font-medium py-1 transition-colors">
+                  <span>Laser Marking Bangalore</span>
                   <ArrowRight size={14} />
                 </Link>
               </nav>

@@ -41,10 +41,10 @@ export const getLocalBusinessSchema = () => ({
   "@id": ORG_ID,
   "name": SITE.name,
   "alternateName": "MAM Industries Bengaluru",
-  "description": "Precision metal cutting, 3kW CNC fiber laser cutting, 250-ton CNC metal bending, fiber laser metal marking, MIG/TIG/laser welding, powder coating, and custom sheet metal fabrication in Bengaluru, serving Karnataka and pan-India OEMs.",
+  "description": "Sheet metal laser cutting (CNC fiber laser for MS, SS, GI, Aluminium), laser marking & engraving, 250T CNC bending & sheet metal fabrication, and industrial powder coating on Kanakapura Main Road, Yelachenahalli, Bengaluru.",
   "image": `${SITE_URL}/og-image.jpg`,
   "logo": `${SITE_URL}/favicon.png`,
-  "url": SITE_URL,
+  "url": `${SITE_URL}/`,
   "telephone": [SITE.phone, "+91 63811 63159"],
   "email": SITE.email,
   "priceRange": "$$",
@@ -76,24 +76,58 @@ export const getLocalBusinessSchema = () => ({
     "opens": "09:00",
     "closes": "20:00"
   },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "reviewCount": "85",
-    "bestRating": "5",
-    "worstRating": "1"
-  },
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
-    "name": "Metal Cutting, Bending, Marking & Fabrication Services",
-    "itemListElement": SERVICES.map((s) => ({
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Service",
-        "name": s.title,
-        "description": s.short
-      }
-    }))
+    "name": "Core Metal Fabrication Services in Bengaluru",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Sheet Metal Laser Cutting (CNC Fiber Laser Cutting)",
+          "url": `${SITE_URL}/laser-cutting-bangalore`,
+          "description": "3kW CNC fiber laser cutting for MS (up to 16mm), SS (up to 8mm), Aluminium (up to 5mm) and GI sheets (up to 4mm) with ±0.1mm precision."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Laser Marking & Engraving",
+          "url": `${SITE_URL}/laser-marking-bangalore`,
+          "description": "Permanent fiber laser marking for serial numbers, QR codes, barcodes, logos and industrial part traceability on MS, SS and Aluminium."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "CNC Bending & Sheet Metal Fabrication",
+          "url": `${SITE_URL}/cnc-bending-bangalore`,
+          "description": "250-ton CNC press brake bending (2500mm bed, ±0.05° accuracy) and custom sheet metal fabrication for prototypes and bulk B2B orders."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Powder Coating Services",
+          "url": `${SITE_URL}/powder-coating-bangalore`,
+          "description": "Industrial powder coating in matte, gloss and textured RAL finishes with surface pretreatment for MS, GI and Aluminium components."
+        }
+      },
+      ...SERVICES.filter(
+        (s) =>
+          !["laser-cutting", "laser-marking", "cnc-bending", "powder-coating"].includes(s.slug)
+      ).map((s) => ({
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": s.title,
+          "description": s.short
+        }
+      }))
+    ]
   },
   "sameAs": [
     "https://www.facebook.com/mamindustries",
@@ -218,6 +252,15 @@ export const getHowToSchema = () => ({
     "text": p.body,
     "url": `${SITE_URL}/contact`
   }))
+});
+
+export const getImageObjectSchema = (url: string, caption: string) => ({
+  "@context": "https://schema.org",
+  "@type": "ImageObject",
+  "contentUrl": url.startsWith("http") ? url : `${SITE_URL}${url}`,
+  "url": url.startsWith("http") ? url : `${SITE_URL}${url}`,
+  "caption": caption,
+  "creator": { "@id": ORG_ID },
 });
 
 export const getFAQPageSchema = (faqs: { q: string; a: string }[]) => ({

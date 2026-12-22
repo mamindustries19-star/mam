@@ -9,8 +9,8 @@ export const SITE = {
   whatsapp: "https://wa.me/917892303386",
   formAccessKey: "5e6757af-ab7d-4b52-8b5d-8608896bbdde",
   address: {
-    line1: "7th Mile, 113, Kanakapura Main Road",
-    line2: "Yelachenahalli, Naidu Layout",
+    line1: "No.113, Kanakapura Road, Yelachenahalli",
+    line2: "Uttarahalli, Bangalore South",
     city: "Bengaluru",
     state: "Karnataka",
     pincode: "560062",

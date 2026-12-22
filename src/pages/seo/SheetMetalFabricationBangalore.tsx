@@ -31,8 +31,8 @@ const SheetMetalFabricationBangalore = () => {
     }
   ];
 
-  const pageTitle = "Sheet Metal Fabrication Bangalore | Custom Sheet Metal Parts Karnataka & India | MAM Industries";
-  const pageDesc = "Precision sheet metal fabrication in Bangalore: CNC laser cutting, 250T CNC bending, TIG/MIG welding, powder coating & laser marking for prototypes and bulk OEM production across Karnataka & India.";
+  const pageTitle = "Sheet Metal Fabrication Bangalore | MAM Industries";
+  const pageDesc = "Custom sheet metal fabrication on Kanakapura Rd, Bengaluru: laser cutting, CNC bending, welding & powder coating. Fast DXF quotes & Bengaluru delivery.";
 
   return (
     <>

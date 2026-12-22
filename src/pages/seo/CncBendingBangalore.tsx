@@ -9,32 +9,32 @@ import { SITE } from "@/lib/site";
 
 const FAQS = [
   {
-    q: "What is your maximum bending length and tonnage capacity in Bangalore?",
-    a: "Our Bangalore plant operates a 250-ton CNC press brake with a 2500mm bed length for forming sheet metal up to 8mm MS and 6mm SS."
+    q: "What CAD file formats do you accept for CNC bending?",
+    a: "We accept .DXF, .DWG, .STEP, and dimensional PDF drawings showing bend radii and angles. Share your files via WhatsApp or email for same-day quotation."
   },
   {
-    q: "What materials do you bend at MAM Industries?",
-    a: "We bend Mild Steel (MS 0.8mm – 8mm), Stainless Steel (SS 0.8mm – 6mm), Aluminium (1mm – 6mm), and Galvanised Iron (GI 0.8mm – 4mm)."
+    q: "Which sheet metal materials and thicknesses do you bend in Bengaluru?",
+    a: "Our 250-ton CNC press brake (2500mm bed, ±0.05° accuracy) bends Mild Steel (MS 0.8mm – 8mm), Stainless Steel (SS 0.8mm – 6mm), Aluminium (1mm – 6mm), and Galvanised Iron (GI 0.8mm – 4mm)."
   },
   {
-    q: "Can you bend parts that have complex laser-cut features?",
-    a: "Yes. Flat blanks laser-cut on our 3kW CNC fiber laser are routed to our press brake cells. We verify hole locations relative to bend lines during DFM review."
+    q: "Is there a minimum order quantity (MOQ) or do you accept prototypes?",
+    a: "No strict MOQ — we bend single-piece prototype brackets, short batches, and high-volume B2B OEM enclosures with fast press brake setup."
   },
   {
-    q: "How do I request a CNC bending quote?",
-    a: "Send your 2D/3D CAD drawing (.STEP, .DXF, .DWG, PDF) to MAM Industries via our contact page or email. We send an itemized quote within 24 hours."
+    q: "What is your typical turnaround time and delivery across Bengaluru?",
+    a: "Prototype and small-batch bending generally ships in 3 to 5 working days, and bulk runs in 1 to 2 weeks from our Kanakapura Main Road, Yelachenahalli plant with delivery across Bengaluru and Karnataka."
   },
   {
-    q: "Do you provide CNC metal bending services for Karnataka and national OEMs?",
-    a: "Yes. We serve Bengaluru, Mysuru, Tumakuru, Hubballi, Hosur, and ship CNC-bent sheet metal brackets, enclosures, and panels across India."
+    q: "Can CNC bending be combined with laser cutting and powder coating?",
+    a: "Yes. Flat blanks cut on our 3kW CNC fiber laser flow straight to our 250T press brake, TIG/MIG welding, laser marking, and RAL powder coating line under one roof."
   }
 ];
 
 const CncBendingBangalore = () => {
   const pageUrl = "/cnc-bending-bangalore";
-  const pageTitle = "CNC Bending & Metal Bending Bangalore | 250T Press Brake Karnataka & India | MAM Industries";
-  const pageDesc = "250-ton CNC press brake metal bending services in Bangalore (2500mm bed, ±0.05° accuracy) for MS, stainless steel & aluminium. Serving Bengaluru, Karnataka & pan-India.";
-  const pageKeywords = "cnc bending bangalore, metal bending bangalore, precision sheet metal bending karnataka, press brake bending bangalore, custom sheet metal forming india, ms ss bending bengaluru";
+  const pageTitle = "CNC Bending Services in Bangalore | MAM Industries";
+  const pageDesc = "250T CNC press brake bending in Kanakapura Rd, Bengaluru for MS, SS, GI & Al sheets. Tight ±0.05° tolerances, custom DXF/CAD & same-day quotes.";
+  const pageKeywords = "cnc bending bangalore, metal bending bengaluru, sheet metal fabrication bangalore, press brake bending kanakapura road, custom sheet metal forming yelachenahalli";
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -161,9 +161,17 @@ const CncBendingBangalore = () => {
               <p className="leading-relaxed text-muted-foreground">
                 Sheet metal components rarely consist of bends alone. Flat blanks cut on our 3kW CNC fiber laser pass immediately to our CNC bending section. This single-vendor workflow guarantees that cutouts, mounting slots, and hole patterns line up accurately with formed bend lines.
               </p>
-              <Link to="/laser-cutting-bangalore" className="inline-flex items-center gap-1 text-xs font-semibold text-accent uppercase tracking-wider hover:underline">
-                Explore Laser Cutting Services in Bangalore <ArrowRight size={14} />
-              </Link>
+              <div className="flex flex-wrap gap-4 pt-1">
+                <Link to="/laser-cutting-bangalore" className="inline-flex items-center gap-1 text-xs font-semibold text-accent uppercase tracking-wider hover:underline">
+                  Laser Cutting Services <ArrowRight size={14} />
+                </Link>
+                <Link to="/powder-coating-bangalore" className="inline-flex items-center gap-1 text-xs font-semibold text-accent uppercase tracking-wider hover:underline">
+                  Powder Coating Services <ArrowRight size={14} />
+                </Link>
+                <Link to="/laser-marking-bangalore" className="inline-flex items-center gap-1 text-xs font-semibold text-accent uppercase tracking-wider hover:underline">
+                  Laser Marking &amp; Engraving <ArrowRight size={14} />
+                </Link>
+              </div>
             </div>
 
             {/* H2: Custom Bent Sheet Metal Components */}
@@ -264,6 +272,10 @@ const CncBendingBangalore = () => {
                 </Link>
                 <Link to="/powder-coating-bangalore" className="flex items-center justify-between text-sm text-muted-foreground hover:text-accent font-medium py-1 transition-colors">
                   <span>Powder Coating Bangalore</span>
+                  <ArrowRight size={14} />
+                </Link>
+                <Link to="/laser-marking-bangalore" className="flex items-center justify-between text-sm text-muted-foreground hover:text-accent font-medium py-1 transition-colors">
+                  <span>Laser Marking Bangalore</span>
                   <ArrowRight size={14} />
                 </Link>
               </nav>

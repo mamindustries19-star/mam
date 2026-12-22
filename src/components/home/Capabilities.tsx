@@ -81,7 +81,7 @@ const Capabilities = () => {
   }, [data]);
 
   return (
-    <section className="bg-background">
+    <section className="bg-background overflow-x-clip">
       {sections.map((section, idx) => (
         <div key={section.id || idx} className="py-16 md:py-24">
           <div className="container grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">

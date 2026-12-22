@@ -142,7 +142,7 @@ const Services = () => {
       </section>
 
       {/* Alternating service rows */}
-      <section className="py-16 md:py-24 bg-background bg-blueprint-light min-h-[50vh]">
+      <section className="py-16 md:py-24 bg-background bg-blueprint-light min-h-[50vh] overflow-x-clip">
         <div className="container space-y-20 md:space-y-28">
           {loading ? (
             <div className="flex justify-center py-20">

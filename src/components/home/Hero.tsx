@@ -1,6 +1,6 @@
 import { useMemo } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, Phone, Star, ShieldCheck, Zap, MessageCircle } from "lucide-react";
+import { ArrowRight, Star, ShieldCheck, Zap } from "lucide-react";
 import { SITE } from "@/lib/site";
 import { useSiteConfig } from "@/lib/queries";
 import AnimatedCounter from "@/components/AnimatedCounter";
@@ -130,22 +130,6 @@ const Hero = () => {
               Get a Quote
               <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
             </Link>
-            <a
-              href={SITE.phoneHref}
-              className="inline-flex items-center gap-2 bg-white/5 border border-white/15 backdrop-blur text-white px-6 py-3.5 rounded-md font-semibold text-sm hover:bg-white/10 transition-all"
-            >
-              <Phone size={16} className="text-accent" />
-              Call Now
-            </a>
-            <a
-              href={SITE.whatsapp}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-highlight text-highlight-foreground px-6 py-3.5 rounded-md font-semibold text-sm hover:bg-highlight/90 transition-all"
-            >
-              <MessageCircle size={16} />
-              WhatsApp Us
-            </a>
             <Link
               to="/services"
               className="inline-flex items-center gap-2 bg-white/5 border border-white/15 backdrop-blur text-white px-6 py-3.5 rounded-md font-semibold text-sm hover:bg-white/10 transition-all"
